@@ -1,1 +1,1 @@
-Welcome to the Sonic-Decompilation-WASM wiki! Here you will find further documentation. See the sidebar.
+Welcome to the Sonic-Decompilation-WASM wiki! Here you will find further documentation. ===>
