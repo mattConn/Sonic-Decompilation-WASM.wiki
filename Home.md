@@ -1,1 +1,1 @@
-Welcome to the Sonic-Decompilation-WASM wiki! Here you should find further documentation for building.
+Welcome to the Sonic-Decompilation-WASM wiki! Here you will find further documentation.
